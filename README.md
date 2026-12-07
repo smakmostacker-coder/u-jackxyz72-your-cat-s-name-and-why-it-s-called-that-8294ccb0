@@ -6,9 +6,9 @@
 
 A one-line entry for make.fun's "Your Cat's Name and Why It's Called That: One Line" bounty. A tiny Node program validates a single original line — one line, under 280 characters — and writes it to `entry.txt`, nothing else.
 
-> My cat's called Mayor because he knocked my coffee off the table, sat in the spill, and looked at me like I'd done it.
+> My cat's called Mayor because he knocked my coffee over, sat in the spill, and waited for my apology.
 
-The name comes from one incident: he knocked a full mug off the table, sat down in the spill, and blamed me for it with his eyes. One vivid, specific moment — not a generic "he is cute" line.
+The name comes from one incident: he knocked my coffee over, sat in the spill, and waited for my apology. One vivid, specific moment — not a generic "he is cute" line.
 
 ## Run it
 
